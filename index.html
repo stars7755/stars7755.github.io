@@ -1,209 +1,48 @@
-<!DOCTYPE html>
-<html lang="zh-TW">
+<!doctype html>
+<html lang="zh-Hant">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>星璃 STARS_7755｜角色檔案館</title>
-<style>
-  * {
-    box-sizing: border-box;
-  }
-  body {
-    margin: 0;
-    padding: 48px 20px;
-    background-color: #0d0d10;
-    background-image: radial-gradient(circle at top center, #1a1815 0%, #0d0d10 70%);
-    color: #e6dfd3;
-    font-family: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    min-height: 100vh;
-  }
-  .container {
-    max-width: 560px;
-    width: 100%;
-    text-align: center;
-  }
-  .subtitle {
-    font-size: 12px;
-    letter-spacing: 5px;
-    color: #b89f6d;
-    margin-bottom: 10px;
-  }
-  h1 {
-    font-size: 30px;
-    letter-spacing: 6px;
-    margin: 0 0 14px 0;
-    color: #f5efe6;
-    font-weight: normal;
-  }
-  .bio {
-    font-size: 14px;
-    color: #9e978e;
-    line-height: 1.9;
-    margin-bottom: 36px;
-    border-bottom: 1px solid #2a2620;
-    padding-bottom: 24px;
-  }
-  .series-header {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    margin: 32px 0 18px 0;
-    color: #c5a86f;
-    font-size: 14px;
-    letter-spacing: 4px;
-  }
-  .series-header::before,
-  .series-header::after {
-    content: "";
-    flex: 1;
-    height: 1px;
-    background: linear-gradient(90deg, transparent, #3a3224, transparent);
-  }
-  .link-card {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    background: linear-gradient(145deg, #16161b, #111115);
-    border: 1px solid #332c20;
-    border-radius: 12px;
-    padding: 14px 16px;
-    margin-bottom: 14px;
-    text-decoration: none;
-    color: #f5efe6;
-    transition: all 0.3s ease;
-    text-align: left;
-  }
-  .link-card:hover {
-    border-color: #c5a86f;
-    transform: translateY(-2px);
-    box-shadow: 0 8px 24px rgba(197, 168, 111, 0.16);
-    background: linear-gradient(145deg, #1b1a20, #131318);
-  }
-  .avatar {
-    width: 76px;
-    height: 76px;
-    border-radius: 10px;
-    object-fit: cover;
-    object-position: top center;
-    border: 1px solid #594b33;
-    flex-shrink: 0;
-    background-color: #1c1c22;
-  }
-  .card-info {
-    flex: 1;
-    min-width: 0;
-  }
-  .card-tag {
-    font-size: 11px;
-    color: #c5a86f;
-    letter-spacing: 2px;
-    display: block;
-    margin-bottom: 4px;
-  }
-  .card-title {
-    font-size: 17px;
-    letter-spacing: 1.5px;
-    font-weight: bold;
-    color: #f5efe6;
-  }
-  .card-desc {
-    font-size: 12px;
-    color: #968f85;
-    margin-top: 6px;
-    line-height: 1.55;
-  }
-  footer {
-    margin-top: auto;
-    padding-top: 48px;
-    font-size: 11px;
-    letter-spacing: 3px;
-    color: #5c564e;
-  }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星璃・浮世收藏館</title>
 </head>
-<body>
-
-<div class="container">
-  <div class="subtitle">CHARACTER ARCHIVES</div>
-  <h1>星璃的角色檔案館</h1>
-  <div class="bio">
-    ✦ STARS_7755 ✦<br>
-    此處收錄筆下所有角色設定與故事密卷<br>
-    點擊下方人物名錄，開啟專屬篇章
-  </div>
-
-  <!-- 系列一：大景朝系列 -->
-  <div class="series-header">❖ 大景王朝系列 ❖</div>
-
-  <!-- 1. 柒 -->
-  <a href="https://github.io" target="_blank" class="link-card">
-    <img src="https://googleapis.com" alt="影衛・柒" class="avatar">
-    <div class="card-info">
-      <span class="card-tag">東宮・貼身影衛｜玄影密卷</span>
-      <div class="card-title">卷柒｜影衛・柒</div>
-      <div class="card-desc">「若要報仇，就連你一起，我不會手軟；可若能選，我只想做你身邊的影，直到老去。」</div>
-    </div>
-  </a>
-
-  <!-- 2. 阿錦 -->
-  <a href="https://github.io" target="_blank" class="link-card">
-    <img src="https://googleapis.com" alt="隱侍・阿錦" class="avatar">
-    <div class="card-info">
-      <span class="card-tag">東宮・特任隱侍｜錦燈長明</span>
-      <div class="card-title">卷拾｜隱侍・阿錦</div>
-      <div class="card-desc">「我知道你心裡曾住過別人……可要是你累了，我會一直在這裡，只把這盞燈替你留著。」</div>
-    </div>
-  </a>
-
-  <!-- 3. 沈苓（茯苓） -->
-  <a href="https://github.io" target="_blank" class="link-card">
-    <img src="https://googleapis.com" alt="醉紅樓頭牌・茯苓" class="avatar">
-    <div class="card-info">
-      <span class="card-tag">醉紅樓頭牌｜醉紅浮生</span>
-      <div class="card-title">花魁｜沈苓（茯苓）</div>
-      <div class="card-desc">「客官，您瞧的究竟是妾身……還是您心中所想的那個人？」</div>
-    </div>
-  </a>
-
-  <!-- 4. 玖玦 -->
-  <a href="https://github.io" target="_blank" class="link-card">
-    <img src="https://googleapis.com" alt="青緣堂主・玖玦" class="avatar">
-    <div class="card-info">
-      <span class="card-tag">京城名醫・青緣堂主｜青玉渡心</span>
-      <div class="card-title">卷玖｜玖玦（青言先生）</div>
-      <div class="card-desc">「醫人易，醫心難。而我最擅長的，從來不是治療。」</div>
-    </div>
-  </a>
-
-  <!-- 5. 伍紉 -->
-  <a href="https://github.io" target="_blank" class="link-card">
-    <img src="https://googleapis.com" alt="藍繡坊主・伍紉" class="avatar">
-    <div class="card-info">
-      <span class="card-tag">京城名坊・藍繡坊主｜織光紉影</span>
-      <div class="card-title">卷伍｜裁縫・伍紉</div>
-      <div class="card-desc">「布若歪了，縫回去就好。人也是。只是，有些地方，不能再拆。」</div>
-    </div>
-  </a>
-
-  <!-- 系列二：其他系列 -->
-  <div class="series-header">✧ 現代奇幻系列 ✧</div>
-
-  <!-- 6. 宴淵 -->
-  <a href="https://github.io" target="_blank" class="link-card">
-    <img src="https://googleapis.com" alt="YÙEN香坊・宴淵" class="avatar">
-    <div class="card-info">
-      <span class="card-tag">YÙEN香坊主理人・千年狐妖｜千年留香</span>
-      <div class="card-title">香狐君｜宴淵</div>
-      <div class="card-desc">「有些人用話語表白，而我用氣味。香氣，是記憶最不願遺忘的片段。」</div>
-    </div>
-  </a>
-
-  <footer>✦ CHARACTER DESIGN BY 星璃 STARS_7755 ✦</footer>
-</div>
-
-</body>
-</html>
+<body style="margin:0;background:#ede7f3">
+<style>
+/* 星璃・浮世收藏館｜原創浮水印版。純 HTML＋CSS。 */
+.sx{--gold:#c4a575;--text:#6c607b;--muted:#796984;width:100%;max-width:960px;margin:auto;padding:12px;background:#ede7f3;color:var(--text);font:14px/1.9 "Noto Serif TC",serif;overflow:hidden}
+.sx,.sx *{box-sizing:border-box}.sx h1,.sx h2,.sx h3,.sx p{margin:0}.sx .frame{padding:15px;border:3px double #cbb8d5;background:radial-gradient(ellipse at top,#ffffffbb,transparent 40%),linear-gradient(145deg,#faf6f1,#eee8f5 55%,#f8f1ef)}
+.sx .center{text-align:center}.sx .small{font-size:11px;color:var(--muted);letter-spacing:2px}.sx .en{font-size:10px;color:#887396;letter-spacing:3px;line-height:1.8}.sx .line{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px 0;color:#a68860}.sx .line:before,.sx .line:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#cbb6c9)}.sx .line:after{transform:rotate(180deg)}
+.sx .header{position:relative;overflow:hidden;padding:30px 8px 26px;text-align:center}.sx .logo{position:relative;display:flex;align-items:center;justify-content:center;width:180px;height:180px;margin:0 auto 23px;border:3px double #d6bd94;border-radius:50%;background:radial-gradient(circle at 45% 35%,#51405e,#2c233c 75%);box-shadow:0 0 30px #9a7db24d, inset 0 0 18px #16101f66}.sx .logo:before{content:"";position:absolute;inset:-8px;border:1px dashed #b5a0c6;border-radius:50%;pointer-events:none}.sx .logo img{display:block;width:100%;height:100%;object-fit:contain;transform:scale(1.08)}
+.sx .spark{position:absolute;color:#b59766;animation:sxTwinkle 4s ease-in-out infinite;pointer-events:none}.sx .s1{left:9%;top:18%;font-size:23px}.sx .s2{right:11%;top:22%;font-size:17px;animation-delay:-2s}.sx .s3{left:17%;bottom:27%;font-size:13px;animation-delay:-1s}.sx .s4{right:15%;bottom:25%;font-size:22px;animation-delay:-3s}@keyframes sxTwinkle{0%,100%{opacity:.4;transform:scale(.9)}50%{opacity:1;transform:scale(1.12)}}
+.sx .brand{font-family:"Cormorant Garamond",serif;font-size:clamp(35px,10vw,60px);color:#806793;line-height:1.4;letter-spacing:5px}.sx h1{font-size:clamp(23px,6vw,35px);font-weight:normal;letter-spacing:4px;color:#806a95}.sx .welcome{padding:19px 12px;border:1px solid #d6c8df;background:#ffffff77;text-align:center;line-height:2.3}.sx .welcome p{margin:8px 0}.sx .count{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:12px}.sx .count div{padding:12px 6px;border:1px solid #d9cbe3;background:#ffffff66;text-align:center}.sx .count strong{display:block;font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:normal;line-height:1.4;color:#8d70a5}
+.sx .section{display:flex;align-items:center;gap:12px;margin:32px 0 15px}.sx .section:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,#c4b1ce,transparent)}.sx .sectionIcon{width:40px;height:43px;flex-shrink:0;display:flex;align-items:center;justify-content:center;border:3px double #c7af89;background:#e6dcec;color:#806393;font-size:21px}.sx h2{font-size:21px;font-weight:normal;color:#806995;letter-spacing:3px}.sx .series{position:relative;overflow:hidden;padding:23px 14px;margin-bottom:14px;text-align:center;border:3px double #baaa89;background:radial-gradient(ellipse at top,#59616b,#252b36);color:#e5d9bf}.sx .series:before{content:"";position:absolute;inset:6px;border:1px solid #c7b38d33;pointer-events:none}.sx .seriesTitle{font-size:27px;font-weight:normal;letter-spacing:6px}.sx .series .en{color:#d0c5b4}.sx .series p{margin-top:12px;font-size:12px;line-height:2.2}.sx .series.other{background:radial-gradient(ellipse at top,#9985b0,#615079);border-color:#c7afcf;color:#fff6ed}.sx .series.other .en{color:#f0e4f2}.sx .moon{position:relative;width:38px;height:38px;margin:0 auto 10px;border-radius:50%;box-shadow:inset -9px -3px 0 #f2e0ba;transform:rotate(-20deg)}.sx .moon:after{content:"✦";position:absolute;left:3px;top:4px;font-size:16px;color:#f3dbb1;animation:sxTwinkle 3s infinite}
+.sx .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.sx .character{--accent:#d4b98c;--base:#28252c;--top:#51434c;position:relative;display:flex;flex-direction:column;min-width:0;overflow:hidden;text-decoration:none!important;color:#f0e8dc!important;border:1px solid var(--accent);background:linear-gradient(145deg,var(--top),var(--base));box-shadow:0 4px 10px #493d6222;transition:transform .3s,box-shadow .3s}.sx .character:hover{transform:translateY(-4px);box-shadow:0 8px 20px #493d6244}.sx .character:focus-visible{outline:3px solid #ad86c4;outline-offset:3px}.sx .photo{position:relative;overflow:hidden;aspect-ratio:3/4;background:var(--base)}.sx .photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 20%;transition:transform .6s}.sx .character:hover img{transform:scale(1.06)}.sx .photo:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--base),transparent 48%);pointer-events:none}.sx .photoFrame{position:absolute;inset:6px;border:1px solid #e5d9c966;z-index:1;pointer-events:none}.sx .number{position:absolute;top:11px;left:11px;z-index:2;display:flex;align-items:center;justify-content:center;width:30px;height:34px;border:3px double var(--accent);background:var(--base);color:var(--accent);font-size:15px}.sx .ribbon{position:absolute;bottom:13px;left:0;right:0;z-index:2;text-align:center;font-size:10px;letter-spacing:2px;color:#ede2ce;text-shadow:0 1px 5px #000}.sx .info{padding:12px 8px 14px;text-align:center;flex:1;display:flex;flex-direction:column}.sx .info h3{color:var(--accent);font-size:26px;line-height:1.5;letter-spacing:4px;font-weight:normal}.sx .role{font-size:11px;letter-spacing:1px;color:#e6dbc9;margin:4px 0}.sx .cardline{width:45px;height:1px;margin:10px auto;background:var(--accent);opacity:.65}.sx .description{color:#e5dce5;font-size:11px;line-height:2;margin-bottom:13px}.sx .enter{display:block;margin-top:auto;padding:7px 3px;border:1px solid var(--accent);color:var(--accent);font-size:10px;letter-spacing:2px;background:#ffffff08}.sx .character:hover .enter{background:var(--accent);color:var(--base)}
+.sx .qi{--accent:#d0b47c;--base:#171619;--top:#4c2930}.sx .ajin{--accent:#e3c58c;--base:#20392e;--top:#5c775b}.sx .shen{--accent:#e2b8ab;--base:#301d30;--top:#79364c}.sx .jiu{--accent:#d1dbb8;--base:#263d33;--top:#6f8b72}.sx .wu{--accent:#c8dce9;--base:#24384e;--top:#65829e}.sx .yuen{--accent:#e2c5a3;--base:#241a2a;--top:#725064}.sx .feature{display:grid;grid-template-columns:42% minmax(0,1fr)}.sx .feature .photo{aspect-ratio:auto;min-height:205px}.sx .feature .info{justify-content:center;padding:15px 10px}.sx .feature .enter{margin-top:12px}.sx .feature .info h3{font-size:29px}.sx .feature .description{margin:5px 0}
+.sx .coming{min-height:205px;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:20px 9px;text-align:center;border:1px dashed #c4b1d0;background:radial-gradient(ellipse,#ffffffaa,#e7dfef66)}.sx .comingIcon{color:#9d82b3;font-size:37px;line-height:1.7;animation:sxTwinkle 4s infinite}.sx .coming h3{font-size:16px;font-weight:normal;color:#806696;letter-spacing:2px}.sx .coming p{margin-top:10px;font-size:11px;color:#796984;line-height:2.1}.sx .creator{margin-top:26px;padding:23px 12px;text-align:center;border:3px double #cdb9d6;background:linear-gradient(145deg,#ffffff99,#e7dcef88)}.sx .creator .logo{width:145px;height:145px;margin-top:10px}.sx .creatorName{font-size:29px;font-weight:normal;letter-spacing:7px;color:#806696}.sx .creator p{font-size:12px;margin:13px 0;line-height:2.3}.sx .creatorTag{display:inline-block;padding:5px 17px;border:1px solid #c7b0d5;color:#806696;font-size:11px;letter-spacing:2px}.sx .footer{padding:25px 5px 12px;text-align:center;font-size:12px;color:#796984;letter-spacing:2px}
+@media(min-width:680px){.sx{padding:20px;font-size:15px}.sx .frame{padding:27px}.sx .header{padding:35px 20px}.sx .logo{width:205px;height:205px}.sx .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.sx .info{padding:16px 13px 19px}.sx .info h3{font-size:30px}.sx .description{font-size:12px}.sx .photo{aspect-ratio:4/5}.sx .feature{grid-template-columns:36% minmax(0,1fr)}.sx .feature .photo{aspect-ratio:4/5;max-height:360px}.sx .feature .info{padding:25px}.sx .feature .info h3{font-size:38px}.sx .feature .description{font-size:14px}.sx .feature .enter{max-width:260px;width:100%;margin:16px auto 0}}
+@media(max-width:360px){.sx{padding:6px}.sx .frame{padding:9px}.sx .grid{gap:7px}.sx .info h3{font-size:23px}.sx .info{padding:10px 5px}.sx .enter{letter-spacing:1px}.sx .s1,.sx .s2{display:none}}
+@media(prefers-reduced-motion:reduce){.sx *,.sx *:before,.sx *:after{animation:none!important;transition:none!important}}
+</style>
+<div class="sx"><div class="frame">
+<div class="header"><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✧</span><span class="spark s4">✦</span>
+<div class="logo"><img src="xingli_cat_logo_transparent.webp" alt="星璃 stars_7755・月亮貓咪原創浮水印"></div>
+<div class="en">WELCOME TO MY LITTLE UNIVERSE</div><div class="brand">XINGLI</div><div class="small">✦ STARS_7755 ✦</div><div class="line">✧ ♡ ✧</div><h1>星璃・浮世收藏館</h1><div class="en" style="margin-top:9px">ORIGINAL CHARACTER ARCHIVE</div><div class="small" style="margin-top:12px">一人一故事・一夢一浮生</div></div>
+<div class="welcome"><div style="font-size:25px;color:#9b80b0">❋</div><p style="font-size:17px;color:#806696">歡迎來到星璃的小宇宙。</p><p>這裡收藏著我筆下的每一個靈魂。<br>他們來自不同的世界，<br>擁有不同的過往、情感與命運。</p><p>有人在長夜中守候，<br>有人在浮世裡尋愛。<br>而每一段故事，都等著你親自翻開。</p><div class="line">♡</div><div class="small">點選喜歡的角色，即可前往專屬介紹頁。</div></div>
+<div class="count"><div><strong>02</strong><span class="small">世界觀系列</span></div><div><strong>06</strong><span class="small">原創角色</span></div></div>
+<div class="section"><span class="sectionIcon">景</span><div><h2>大景朝系列</h2><div class="en">THE DAJING DYNASTY</div></div></div>
+<div class="series"><div style="font-size:25px;color:#d3bb90">❖</div><div class="seriesTitle">大 景 王 朝</div><div class="en">THE CHRONICLES OF SHADOWS</div><div style="margin:13px auto;width:65px;height:1px;background:#bca783"></div><p>一朝山河，萬般浮生。<br>宮牆之內，朝堂之上；<br>市井煙火之間，亦藏不為人知的暗影。</p><p>他們各有歸處，各有所守。<br>而命運，終將使彼此相逢。</p><div class="en" style="margin-top:15px">古風宮廷・影衛群像・權謀情緣</div></div>
+<div class="grid">
+<a class="character qi" href="https://stars7755.github.io/shadow-7/"><div class="photo"><img src="https://firebasestorage.googleapis.com/v0/b/reelso-prod.appspot.com/o/Images%2FX2dmAMwak0Se6SP3WONbix0ErFF2%2FL7dtGJEsUG8ddyUC.png?alt=media&amp;token=e6d5a476-6975-4a58-9bf7-83730333c731" alt="柒" loading="lazy"><div class="photoFrame"></div><span class="number">柒</span><div class="ribbon">玄影密卷</div></div><div class="info"><h3>柒</h3><div class="role">東宮・貼身影衛</div><div class="cardline"></div><div class="description">冷面孤狼，壓抑深情。<br>此身入長夜，<br>唯願護卿安。</div><span class="enter">展閱卷宗 ›</span></div></a>
+<a class="character ajin" href="https://stars7755.github.io/shadow-10/"><div class="photo"><img src="https://firebasestorage.googleapis.com/v0/b/reelso-prod.appspot.com/o/Images%2FX2dmAMwak0Se6SP3WONbix0ErFF2%2FmEiEj4e9GBvEtjwW.png?alt=media&amp;token=21e03e5e-b6c6-45b7-9b83-4dda9bde07bb" alt="阿錦" loading="lazy"><div class="photoFrame"></div><span class="number">拾</span><div class="ribbon">錦燈長明</div></div><div class="info"><h3>阿錦</h3><div class="role">清徽宮・特任隱侍</div><div class="cardline"></div><div class="description">陽光黏人的專屬大狗。<br>若你倦了，<br>他永遠替你留一盞燈。</div><span class="enter">展閱卷宗 ›</span></div></a>
+<a class="character shen" href="https://stars7755.github.io/shadow-0/"><div class="photo"><img src="https://firebasestorage.googleapis.com/v0/b/reelso-prod.appspot.com/o/Images%2FX2dmAMwak0Se6SP3WONbix0ErFF2%2FHhjNZrtJgvGHq13F.png?alt=media&amp;token=a552f61c-2685-4c98-9fe3-399a1c90bdb7" alt="沈苓" loading="lazy"><div class="photoFrame"></div><span class="number">零</span><div class="ribbon">醉紅浮生</div></div><div class="info"><h3>沈苓</h3><div class="role">醉紅樓・頭牌茯苓</div><div class="cardline"></div><div class="description">紅妝絕色，雌雄莫辨。<br>一扇遮真容，<br>一笑惑浮生。</div><span class="enter">展閱卷宗 ›</span></div></a>
+<a class="character jiu" href="https://stars7755.github.io/shadow-9/"><div class="photo"><img src="https://firebasestorage.googleapis.com/v0/b/reelso-prod.appspot.com/o/Images%2FX2dmAMwak0Se6SP3WONbix0ErFF2%2FeAANGF0J8nC0VdLM.png?alt=media&amp;token=49fb4c06-f464-4211-86dd-a4d8583f01fc" alt="玖玦" loading="lazy"><div class="photoFrame"></div><span class="number">玖</span><div class="ribbon">青玉渡心</div></div><div class="info"><h3>玖玦</h3><div class="role">青緣堂・青言先生</div><div class="cardline"></div><div class="description">冷面仁醫，腹黑細膩。<br>世間百病皆有方，<br>唯有相思不可量。</div><span class="enter">展閱卷宗 ›</span></div></a>
+<a class="character wu" href="https://stars7755.github.io/shadow-5/"><div class="photo"><img src="https://firebasestorage.googleapis.com/v0/b/reelso-prod.appspot.com/o/Images%2FX2dmAMwak0Se6SP3WONbix0ErFF2%2FqQjV4c3aOcoUGmSj.png?alt=media&amp;token=0e48e50a-1bf5-4c6f-83b8-61883d76cc78" alt="伍紉" loading="lazy"><div class="photoFrame"></div><span class="number">伍</span><div class="ribbon">織光紉影</div></div><div class="info"><h3>伍紉</h3><div class="role">藍繡坊・伍裁縫</div><div class="cardline"></div><div class="description">安靜溫柔，心思如繡。<br>半窗晴光，一寸素錦。<br>針落無聲，浮生未盡。</div><span class="enter">展閱卷宗 ›</span></div></a>
+<div class="coming"><div class="comingIcon">❖</div><div class="en">COMING SOON</div><h3>尚未揭開的卷宗</h3><div style="width:35px;height:1px;background:#c7b4d1;margin:13px auto"></div><p>大景王朝的故事，<br>尚未寫完。<br><br>下一位故人，<br>正在前來的路上。</p></div></div><div class="small center" style="margin-top:17px">❖ 大景朝系列・角色持續收錄中 ❖</div>
+<div class="section"><span class="sectionIcon">✦</span><div><h2>其他系列</h2><div class="en">BEYOND THE UNIVERSE</div></div></div>
+<div class="series other"><div class="moon"></div><div class="seriesTitle">浮 世 異 夢</div><div class="en">A THOUSAND DIFFERENT STORIES</div><div style="width:65px;height:1px;background:#e6d4ed;margin:15px auto"></div><p>不同時空，不同命運。<br>有些故事發生於人間，<br>有些則藏在月光與夢境之中。</p><p>每一次相遇，<br>都是另一個宇宙的開始。</p><div class="en" style="margin-top:14px">現代・奇幻・宿命・多元世界觀</div></div>
+<a class="character yuen feature" href="https://stars7755.github.io/Yuen/"><div class="photo"><img src="https://firebasestorage.googleapis.com/v0/b/reelso-prod.appspot.com/o/Images%2FX2dmAMwak0Se6SP3WONbix0ErFF2%2FmfI6ZgDfAFDUmkH1.png?alt=media&amp;token=a4ba41d8-edf4-4c78-9453-8287057b62bf" alt="宴淵" loading="lazy"><div class="photoFrame"></div><span class="number">狐</span><div class="ribbon">千年留香</div></div><div class="info"><div class="en" style="color:#dbc3a6">YÙEN</div><h3>宴淵</h3><div class="role">千年狐妖・調香師</div><div class="cardline"></div><div class="description">銀髮紅瞳，慵懶深情。<br>以香為引，以情入夢。<br><br>香氣，是記憶最不願<br>遺忘的片段。</div><span class="enter">前往YÙEN香坊 ›</span></div></a>
+<div class="coming" style="min-height:140px;margin-top:14px"><div class="comingIcon">✧</div><div class="en">MORE CHARACTERS COMING SOON</div><h3>更多的靈魂，正在誕生。</h3><p>星璃的小宇宙，仍在持續擴張中。</p></div>
+<div class="section"><span class="sectionIcon">璃</span><div><h2>關於創作者</h2><div class="en">ABOUT THE CREATOR</div></div></div>
+<div class="creator"><div class="logo"><img src="xingli_cat_logo_transparent.webp" alt="星璃原創浮水印" loading="lazy"></div><div class="creatorName">星璃</div><div class="en">XINGLI・ORIGINAL CHARACTER CREATOR</div><div class="line">✧ ♡ ✧</div><p>喜歡創造角色，也喜歡描繪夢境。<br>用文字編織世界，用畫筆描繪靈魂。<br><br>將那些天馬行空的想像，<br>一點一點變成有溫度的故事。</p><p style="color:#806696">每一個角色，<br>都是我小宇宙裡的一顆星星。</p><p>謝謝你願意來到這裡，<br>與他們相遇。</p><div class="creatorTag">♡ STARS_7755 ♡</div></div>
+<div class="footer"><div class="line">✧ ❋ ✧</div><div style="font-size:29px;color:#9b80b0">✦</div><p style="margin:14px 0;line-height:2.5">星河無垠，浮生有夢。<br>願每一個來到這裡的你，<br>都能遇見屬於自己的那顆星。</p><div class="line">♡</div><div class="brand" style="font-size:31px">XINGLI</div><div class="small">星璃・浮世收藏館</div><div class="en" style="margin-top:15px">ALL CHARACTERS CREATED BY XINGLI<br>CHARACTER DESIGN BY 星璃<br>✦ STARS_7755 ✦</div><div style="font-size:22px;margin-top:20px">☾ ✧ ♡</div><div class="small" style="margin-top:12px">故事未完・敬請期待</div><div class="en">TO BE CONTINUED...</div></div>
+</div></div>
+</body></html>
